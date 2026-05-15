@@ -1,0 +1,40 @@
+.info-bar {
+    padding: 16px 24px;
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    &__info {
+        display: flex;
+        gap: 40px;
+
+        &_item {
+            font-size: 14px;
+            color: #000;
+
+            b {
+                font-size: 18px;
+                display: block;
+            }
+        }
+    }
+
+    @media (max-width: 640px){
+        display: block;
+
+        &__info {
+            display: block;
+
+            &_item {
+                margin-bottom: 24px;
+            }
+        }
+    }
+
+    @media (max-width: 1024px) {
+        &__info {
+            gap: 16px;
+        }
+    }
+}

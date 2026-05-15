@@ -1,0 +1,32 @@
+.hero {
+    padding-top: 64px;
+    padding-bottom: 100px;
+
+    &__text {
+        margin: 64px 0;
+        font-weight: 800;
+        font-size: 40px;
+        line-height: 50px;
+        text-align: center;
+    }
+
+    &__logo {
+        margin: 0 auto;
+        height: 300px;
+        display: block;
+    }
+
+    @media (max-width: 640px) {
+        padding: 40px 0;
+
+        &__logo {
+            height: 200px;
+        }
+
+        &__text {
+            font-size: 22px;
+            line-height: 24px;
+            margin: 24px 0;
+        }
+    }
+}

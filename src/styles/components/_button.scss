@@ -1,0 +1,23 @@
+.button {
+    padding: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    white-space: nowrap;
+
+    &--primary {
+        color: #fff;
+        background-color: #0532f8;
+    }
+
+    @media (max-width:640px) {
+        display: block;
+        width: 100%;
+    }
+
+    @media (max-width: 1024px) {
+        display: flex;
+        align-items: center;
+    }
+}
